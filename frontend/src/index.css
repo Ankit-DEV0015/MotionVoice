@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100;
+  }
+
+  /* High Contrast Mode */
+  .high-contrast {
+    --hc-bg: #000000;
+    --hc-fg: #ffffff;
+    --hc-accent: #facc15;
+  }
+
+  .high-contrast body,
+  .high-contrast .hc-surface {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+    border-color: #facc15 !important;
+  }
+
+  .high-contrast button,
+  .high-contrast a {
+    outline-color: #facc15 !important;
+  }
+
+  /* Reduced Motion */
+  .reduced-motion *,
+  .reduced-motion *::before,
+  .reduced-motion *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+
+  /* Accessible visible focus indicators */
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-teal-600;
+  }
+}

@@ -1,0 +1,50 @@
+# MotionVoice Backend Requirements
+# Python 3.11
+
+# Web Framework
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+websockets==12.0
+python-multipart==0.0.9
+
+# Data Validation
+pydantic==2.7.1
+pydantic-settings==2.2.1
+
+# Database
+sqlalchemy[asyncio]>=2.0.30
+alembic>=1.13.1
+aiosqlite>=0.20.0
+greenlet>=3.0.0
+email-validator>=2.1.0
+
+# Security
+argon2-cffi==23.1.0
+python-jose[cryptography]==3.3.0
+passlib[argon2]==1.7.4
+itsdangerous==2.2.0
+
+# Computer Vision
+opencv-python-headless==4.9.0.80
+mediapipe==0.10.14
+numpy==1.26.4
+
+# Machine Learning
+torch==2.3.0
+scikit-learn==1.4.2
+pandas==2.2.2
+joblib==1.4.2
+
+# Utilities
+python-dotenv==1.0.1
+httpx==0.27.0
+anyio==4.3.0
+slowapi==0.1.9
+
+# Testing
+pytest==8.2.0
+pytest-asyncio==0.23.6
+httpx==0.27.0
+
+# Logging
+structlog==24.1.0

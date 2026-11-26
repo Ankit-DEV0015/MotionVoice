@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.db
+*.sqlite3
+
+# Node
+node_modules/
+dist/
+.env
+.env.local
+
+# Storage & Models (keep directories, ignore user data)
+storage/datasets/*
+!storage/datasets/.gitkeep
+storage/checkpoints/*
+!storage/checkpoints/.gitkeep
+
+# IDE
+.vscode/
+.idea/
